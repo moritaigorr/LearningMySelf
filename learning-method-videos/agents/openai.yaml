@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Study Path + Videos"
+  short_description: "Create a study plan and narrated lesson videos"
+  default_prompt: "Turn this subject into a practical study plan with short lessons, active recall, spaced review, and narrated video lessons when requested."
